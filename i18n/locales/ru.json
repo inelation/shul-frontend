@@ -1,0 +1,20 @@
+{
+  "app.title": "Платформа синагоги",
+  "index.heading": "Предстоящий аукцион",
+  "index.loading": "Загрузка…",
+  "index.error": "Не удалось загрузить аукцион",
+  "index.none": "Нет предстоящих аукционов",
+  "index.status": "Статус",
+  "index.eventDate": "Дата события",
+  "nav.signIn": "Войти",
+  "nav.signOut": "Выйти",
+  "nav.myBids": "Мои ставки",
+  "nav.profile": "Профиль",
+  "login.heading": "Вход",
+  "login.google": "Войти через Google",
+  "login.phonePlaceholder": "+7 999 000 00 00",
+  "login.sendCode": "Отправить код",
+  "login.codePlaceholder": "Код подтверждения",
+  "login.verify": "Подтвердить",
+  "lot.bid": "Ставка"
+}

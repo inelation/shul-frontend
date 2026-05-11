@@ -1,0 +1,20 @@
+{
+  "app.title": "Shul Platform",
+  "index.heading": "Upcoming Auction",
+  "index.loading": "Loading…",
+  "index.error": "Failed to load auction",
+  "index.none": "No upcoming auction",
+  "index.status": "Status",
+  "index.eventDate": "Event date",
+  "nav.signIn": "Sign in",
+  "nav.signOut": "Sign out",
+  "nav.myBids": "My bids",
+  "nav.profile": "Profile",
+  "login.heading": "Sign in",
+  "login.google": "Continue with Google",
+  "login.phonePlaceholder": "+1 555 555 0100",
+  "login.sendCode": "Send code",
+  "login.codePlaceholder": "Verification code",
+  "login.verify": "Verify",
+  "lot.bid": "Bid"
+}

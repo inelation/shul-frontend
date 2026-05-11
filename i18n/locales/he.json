@@ -1,0 +1,20 @@
+{
+  "app.title": "פלטפורמת בית הכנסת",
+  "index.heading": "מכירה פומבית קרובה",
+  "index.loading": "טוען…",
+  "index.error": "טעינת המכירה נכשלה",
+  "index.none": "אין מכירה פומבית קרובה",
+  "index.status": "סטטוס",
+  "index.eventDate": "תאריך האירוע",
+  "nav.signIn": "כניסה",
+  "nav.signOut": "יציאה",
+  "nav.myBids": "ההצעות שלי",
+  "nav.profile": "פרופיל",
+  "login.heading": "כניסה",
+  "login.google": "המשך עם Google",
+  "login.phonePlaceholder": "+972 50 000 0000",
+  "login.sendCode": "שליחת קוד",
+  "login.codePlaceholder": "קוד אימות",
+  "login.verify": "אימות",
+  "lot.bid": "הצעה"
+}

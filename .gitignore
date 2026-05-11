@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Nuxt build outputs
+.nuxt/
+.output/
+.data/
+.nitro/
+dist/
+
+# Caches
+.cache/
+.vite/
+*.tsbuildinfo
+.eslintcache
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Firebase (keep .firebaserc — project id is committed; only the local override is private)
+.firebase/
+.firebaserc.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
